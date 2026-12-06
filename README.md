@@ -1,6 +1,6 @@
 # 天枢导航 · 客户端安装包
 
-当前版本：1.1.030
+当前版本：1.1.031
 
 - 演示：https://nav.ediy.net/demo/
 - 主页：https://nav.ediy.net
@@ -9,14 +9,15 @@
 
 | 文件 | 架构 | 说明 | 大小 | SHA256 |
 | --- | --- | --- | --- | --- |
-| `fpk/tianshu-nav-1.1.030-arm.fpk` | ARM64 | 飞牛 fnOS 安装包 | 61.4 MB | `0BE0D39AE04030BF08E8E877D28E6A7266B466E7293AC8B446E2CB6A781A9C1E` |
-| `fpk/tianshu-nav-1.1.030-x86.fpk` | x86 / amd64 | 飞牛 fnOS 安装包 | 61.9 MB | `96DFC7790B0BEBB39351821AF53EF0DB329C36C9CDC3F521F7F5F331062847CA` |
-| `docker/tianshu-nav-docker-1.1.030-arm.zip` | ARM64 | Docker 离线部署包（含镜像） | 60.2 MB | `E0C9AD035C8F5E5120CF3DAC53AFC066175B43536857E6E9ED669BCAF9B721C0` |
-| `docker/tianshu-nav-docker-1.1.030-x86.zip` | x86 / amd64 | Docker 离线部署包（含镜像） | 60.7 MB | `0681B44C045BCD940F8EAFCA913704957E3CD17FB06059FA369A08A79F82D9D2` |
-| `docker/tianshu-nav-docker-online-1.1.030-x86.zip` | x86 / amd64 | Docker 在线部署包（本地构建镜像） | 2.2 MB | `CE304E9FD99D546EB78B42E463B8D9E9FED782994234D423DAE2CA812C986EBE` |
-| `docker/tianshu-nav-docker-online-1.1.030-arm.zip` | ARM64 | Docker 在线部署包（本地构建镜像） | 2.2 MB | `A932A2DF861BAB3204FCB3A0D471D20F9944C428A1DB8A109622D30F7FAA38CC` |
+| `fpk/tianshu-nav-1.1.031-arm.fpk` | ARM64 | 飞牛 fnOS 安装包 | 63.7 MB | `D72A292D0D40B2DFFEC8E6A07BF65550F7A5D0F3B2A4AFE14BA2F25996688F7B` |
+| `fpk/tianshu-nav-1.1.031-x86.fpk` | x86 / amd64 | 飞牛 fnOS 安装包 | 63.9 MB | `21DC9DF62E68AD7F28739A1141841F811B3F9CBF3200CCD2286A7451BA1BC7A0` |
+| `docker/tianshu-nav-docker-1.1.031-arm.zip` | ARM64 | Docker 离线部署包（含镜像） | 60.2 MB | `BC6661ABA729C3EA0E3BC714F8740A4AE43742A25E4503B6792B3BB99721F98C` |
+| `docker/tianshu-nav-docker-1.1.031-x86.zip` | x86 / amd64 | Docker 离线部署包（含镜像） | 60.7 MB | `4028F978432DB4861422D3A62494B1F92AC676D4CAE15AEC90F4A8A877DD9DC7` |
+| `docker/tianshu-nav-docker-online-1.1.031-x86.zip` | x86 / amd64 | Docker 在线部署包（本地构建镜像） | 2.2 MB | `C83DFAAD66509D8ABD9A2FB877A70CB3740FB88D9E5E8F1DE0B7AE8B4AD943D9` |
+| `docker/tianshu-nav-docker-online-1.1.031-arm.zip` | ARM64 | Docker 在线部署包（本地构建镜像） | 2.2 MB | `D0354713057C2CFF9EFF5B87DAB05765C477C8447E9F099640E24DCC0F6CE192` |
+| `docker/tianshu-nav-docker-1.1.031-x86.zip` | x86 / amd64 | Docker 离线部署包（含镜像） | 60.7 MB | `4028F978432DB4861422D3A62494B1F92AC676D4CAE15AEC90F4A8A877DD9DC7` |
 
-完整 SHA256 清单见 [SHA256清单-正式版递增-v1.1.030.md](SHA256清单-正式版递增-v1.1.030.md)。
+完整 SHA256 清单见 [SHA256清单-正式版递增-v1.1.031.md](SHA256清单-正式版递增-v1.1.031.md)。
 
 ## 安装
 
