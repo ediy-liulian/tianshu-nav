@@ -1,6 +1,6 @@
 # 天枢导航 · 客户端安装包
 
-当前版本：1.1.036
+当前版本：1.1.038
 
 - 演示：https://nav.ediy.net/demo/
 - 主页：https://nav.ediy.net
@@ -9,14 +9,14 @@
 
 | 文件 | 架构 | 说明 | 大小 | SHA256 |
 | --- | --- | --- | --- | --- |
-| `fpk/tianshu-nav-1.1.036-arm.fpk` | ARM64 | 飞牛 fnOS 安装包 | 63.7 MB | `0C7DEE4B0E3B40F5FE223C0F76E76868EAD6F4EA0AD983D5C75447BFF3CC25CA` |
-| `fpk/tianshu-nav-1.1.036-x86.fpk` | x86 / amd64 | 飞牛 fnOS 安装包 | 63.9 MB | `287594C749C3150781DD3DAD6BD4C11770123AAA083170839E711BA668B30ADD` |
-| `docker/tianshu-nav-docker-1.1.036-arm.zip` | ARM64 | Docker 离线部署包（含镜像） | 60.2 MB | `9F937CD38B9F4BD96F5C3D13A2C11080FA635C63A124C784BBD06E0B2A3BEE26` |
-| `docker/tianshu-nav-docker-1.1.036-x86.zip` | x86 / amd64 | Docker 离线部署包（含镜像） | 60.7 MB | `D0D8E47BAF776D8B2CEF188652D0CC508E9CE04F521F26E9AEC16A6BED4EAF31` |
-| `docker/tianshu-nav-docker-online-1.1.036-x86.zip` | x86 / amd64 | Docker 在线部署包（本地构建镜像） | 2.2 MB | `0E36525787F6671650D1750E89A07DE7FB259C5F80237C9B2B7A8FB316DA92CE` |
-| `docker/tianshu-nav-docker-online-1.1.036-arm.zip` | ARM64 | Docker 在线部署包（本地构建镜像） | 2.2 MB | `93604A50645390278DEA3C582238C588F3477BC5131A7764207082A8482B6911` |
+| `fpk/tianshu-nav-1.1.038-arm.fpk` | ARM64 | 飞牛 fnOS 安装包 | 63.7 MB | `6F6038A6D5F218662708D4C20CF6624CD1ABC491273AAFDC1E6D2BA51957AD14` |
+| `fpk/tianshu-nav-1.1.038-x86.fpk` | x86 / amd64 | 飞牛 fnOS 安装包 | 63.9 MB | `6E3BACC75CC86F9A5D64DBF75FA30F04E82855E69DF4184F21B865B674A6DA5C` |
+| `docker/tianshu-nav-docker-1.1.038-arm.zip` | ARM64 | Docker 离线部署包（含镜像） | 60.2 MB | `FFF4CC3BB177C22DF217EFC425A33C1C147E467EE16290970982F8BF3A844E47` |
+| `docker/tianshu-nav-docker-1.1.038-x86.zip` | x86 / amd64 | Docker 离线部署包（含镜像） | 60.7 MB | `E339BC19282126B0EEB6B42DFB019A16DA9BA4AD3140F938ADF387B2A553B339` |
+| `docker/tianshu-nav-docker-online-1.1.038-x86.zip` | x86 / amd64 | Docker 在线部署包（本地构建镜像） | 2.2 MB | `0E42F7025CBF887D8632E611577DFE7D4794F4E2B4EAABB7225BB9F958F7123A` |
+| `docker/tianshu-nav-docker-online-1.1.038-arm.zip` | ARM64 | Docker 在线部署包（本地构建镜像） | 2.2 MB | `82727FF9171F6E97DC55FFBD879A9BF1BF1D9BE19F96A2F85D2BA3D7DF8FA840` |
 
-完整 SHA256 清单见 [SHA256清单-正式版递增-v1.1.036.md](SHA256清单-正式版递增-v1.1.036.md)。
+完整 SHA256 清单见 [SHA256清单-正式版递增-v1.1.038.md](SHA256清单-正式版递增-v1.1.038.md)。
 
 ## 安装
 
